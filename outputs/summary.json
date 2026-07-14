@@ -1,0 +1,18 @@
+{
+  "data_start": "2000-01-04",
+  "data_end": "2015-12-31",
+  "curve_date": "2015-12-31",
+  "observations": 3970,
+  "tenors": 120,
+  "short_rate_proxy": "ZC025YR",
+  "historical_mean_reversion": 0.2747128717530456,
+  "historical_long_run_log_rate": -4.639328367940089,
+  "historical_volatility": 0.6754993586898502,
+  "mle_converged": true,
+  "max_discount_factor_error": 3.3306690738754696e-16,
+  "max_abs_yield_error_bp": 1.925543058334256e-12,
+  "minimum_tree_rate": 4.395615049929014e-05,
+  "maximum_tree_rate": 2.2172119361623093,
+  "illustrative_5y_into_10y_zcb_call_strike": 0.8922343113598687,
+  "illustrative_5y_into_10y_zcb_call_price": 0.017270413587031182
+}
